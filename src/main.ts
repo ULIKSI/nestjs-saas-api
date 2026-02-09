@@ -23,6 +23,8 @@ async function bootstrap(): Promise<void> {
             bufferLogs: true,
         });
 
+        app.setGlobalPrefix('api');
+
         const config = app.get(ConfigService);
         const logger = app.get(Logger);
         const env = config.get('app.env');
