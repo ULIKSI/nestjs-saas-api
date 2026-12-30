@@ -1,27 +1,18 @@
-# NestJS Starter Boilerplate 🚀
+# NestJS SaaS API
 
-<div align="center">
+This project builds on [Harsh Makwana’s NestJS Starter](https://github.com/hmake98/nestjs-starter), distributed under the [MIT License](LICENSE). The authentication, database, queues, MCP integration and original test suite come from the starter.
 
-[![CodeQL](https://github.com/hmake98/nestjs-starter/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/hmake98/nestjs-starter/actions/workflows/github-code-scanning/codeql)
-[![Test](https://github.com/hmake98/nestjs-starter/actions/workflows/test.yml/badge.svg)](https://github.com/hmake98/nestjs-starter/actions/workflows/test.yml)
-![Node.js Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)
-![Statements](https://img.shields.io/badge/statements-100%25-brightgreen.svg?style=flat)
-![Branches](https://img.shields.io/badge/branches-97.84%25-brightgreen.svg?style=flat)
-![Functions](https://img.shields.io/badge/functions-100%25-brightgreen.svg?style=flat)
-![Lines](https://img.shields.io/badge/lines-100%25-brightgreen.svg?style=flat)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+## What changed here
 
-</div>
+[Uliks Zeqiri](https://github.com/ULIKSI) added the global `api` prefix in [e717592](https://github.com/ULIKSI/nestjs-saas-api/commit/e7175925679080630199e945a626fe7ddb713136). For example, the [health controller](src/app/controllers/health.controller.ts) declares a version-neutral route. Its intended path is `/api/health`, without a version segment.
 
-<p align="center">
-  A production-ready NestJS boilerplate with comprehensive features and best practices for building scalable, enterprise-grade APIs.
-</p>
+## Verification
 
-<p align="center">
-  <strong>⚡️ Quick Start</strong> • <strong>🐳 Docker Ready</strong> • <strong>☸️ Kubernetes Ready</strong> • <strong>🤖 AI/MCP Integrated</strong>
-</p>
+See this repository’s [test runs](https://github.com/ULIKSI/nestjs-saas-api/actions/workflows/test.yml) for results on individual revisions. A clean checkout at `e717592` lacks the local MCP package referenced in `package.json`. The application imports it at startup.
 
----
+## Upstream guide
+
+The following starter documentation describes Harsh Makwana’s project. Its clone command targets the upstream repository. Its deployment examples and setup instructions have not been verified for this repository.
 
 ### 🎯 What's Included
 
@@ -46,7 +37,7 @@
 - ✅ Docker & Docker Compose
 - ✅ Kubernetes Manifests (HPA, Ingress)
 - ✅ GitHub Actions CI/CD
-- ✅ Jest Testing (75%+ Coverage)
+- ✅ Jest testing
 - ✅ ESLint + Prettier + Husky
 - ✅ Structured Logging (Pino)
 - ✅ Model Context Protocol (MCP)
@@ -1219,7 +1210,7 @@ If you encounter issues not covered here:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 👨‍💻 Author
+## 👨‍💻 Upstream author
 
 **Harsh Makwana**
 
